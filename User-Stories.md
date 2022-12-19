@@ -1,6 +1,6 @@
 # Users
 
-****Sign Up
+**Sign Up**
 
 ## Login
 
