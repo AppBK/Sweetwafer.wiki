@@ -28,4 +28,5 @@ Sweetwafer is an e-commerce site that is dedicated to providing musicians access
 
 * AWS
 * Search Bar
+* Chat Help Bot
 
