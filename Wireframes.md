@@ -11,9 +11,12 @@
 
 
 ## Shipping Page
+<img width="1423" alt="shipping" src="https://user-images.githubusercontent.com/107947798/208588820-3fdeffe6-cba1-4b35-90a1-b942426773ed.png">
 
 
 ## Billing Page
+<img width="1425" alt="billing" src="https://user-images.githubusercontent.com/107947798/208588868-951ceb96-d4cb-4e20-994f-9d3ad32631bb.png">
 
 
-## 
+## Review Add Page
+<img width="1504" alt="review_add" src="https://user-images.githubusercontent.com/107947798/208588763-a38ebcaa-6ea2-4086-b524-e2ab391678be.png">
