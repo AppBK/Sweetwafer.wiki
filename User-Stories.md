@@ -72,7 +72,8 @@
 
 # BONUS
 
-## Search Bar  |  **Enable search functionality for the site!!**
+## Search Bar
+    **Enable search functionality for the site!!**
 
 
 ## Help Bot |
