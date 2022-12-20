@@ -26,11 +26,11 @@
 
 
 
-## Shipping Page
+## Shipping Form
 <img width="1423" alt="shipping" src="https://user-images.githubusercontent.com/107947798/208588820-3fdeffe6-cba1-4b35-90a1-b942426773ed.png">
 
 
-## Billing Page
+## Billing Form
 <img width="1425" alt="billing" src="https://user-images.githubusercontent.com/107947798/208588868-951ceb96-d4cb-4e20-994f-9d3ad32631bb.png">
 
 
