@@ -1,4 +1,4 @@
-## Users
+# Users
 
 ### Sign Up
 
@@ -25,15 +25,6 @@
 ### Delete a Review that you own
 
 
-# Administrator
-
-## Inventory (Feature 1: Admin -> CRUD)
-
-### Add new items to Inventory
-### Edit items in Inventory
-### Delete items from Inventory
-
-
 ## Shopping Cart (Feature 3: User -> CRUD)
 ***All new users will have a unique cart with id generated for them upon account signup***
 
@@ -46,6 +37,16 @@
 ### Delete Cart Contents
 
 ### Checkout
+
+
+
+# Administrator
+
+## Inventory (Feature 1: Admin -> CRUD)
+
+### Add new items to Inventory
+### Edit items in Inventory
+### Delete items from Inventory
 
 
 ## Sales Engineers (Feature 4: Admin -> CRUD)
