@@ -2,72 +2,72 @@
 
 ### Sign Up
 
-**Login**
+### Login
 
-**Demo User**
+### Demo User
 
-**Logout**
+### Logout
 
 
 ## Inventory (Feature 1: User -> Read)
 
-**View Inventory
+### View Inventory
 
 
 ## Reviews (Feature 2: User -> CRUD)
 
-**Create a Review**
+### Create a Review
 
-**View Reviews for a product**
+### View Reviews for a product
 
-**Edit a Review that you own**
+### Edit a Review that you own
 
-**Delete a Review that you own**
+### Delete a Review that you own
 
 
 # Administrator
 
 ## Inventory (Feature 1: Admin -> CRUD)
 
-**Add new items to Inventory**
-**Edit items in Inventory**
-**Delete items from Inventory**
+### Add new items to Inventory
+### Edit items in Inventory
+### Delete items from Inventory
 
 
 ## Shopping Cart (Feature 3: User -> CRUD)
 ***All new users will have a unique cart with id generated for them upon account signup***
 
-**View Cart**
+### View Cart
 
-**Add to Cart**
+### Add to Cart
 
-**Update Cart**
+### Update Cart
 
-**Delete Cart Contents**
+### Delete Cart Contents
 
-**Checkout**
+### Checkout
 
 
 ## Sales Engineers (Feature 4: Admin -> CRUD)
 
-**View current sales team**
+### View current sales team
 
-**Add a new sales person to the team**
+### Add a new sales person to the team
 
-**Edit sales person info**
+### Edit sales person info
 
-**Delete a sales engineer**
+### Delete a sales engineer
 
 
 ## Product Images (Feature 5: Admin -> CRUD)
 
-**View product images**
+### View product images
 
-**Add new images for a product**
+### Add new images for a product
 
-**Edit an image for a product**
+### Edit an image for a product
 
-**Delete images for a product**
+### Delete images for a product
 
 
 # BONUS
