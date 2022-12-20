@@ -12,10 +12,9 @@
 
 ### Login
 * I want to be able to log into the site when visiting after account creation.
- * I would like to use my email address and password to log into the site.
-
- * When I enter invalid data on the login form:
-  * I would like the site to inform me about invalid input in a clear manner.
+* I would like to use my email address and password to log into the site.
+* When I enter invalid data on the login form:
+* I would like the site to inform me about invalid input in a clear manner.
 
 ### Demo User
 * I would like to have access to a demo user account that can be accessed by a button on signup or login:
