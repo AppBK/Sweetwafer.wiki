@@ -72,11 +72,11 @@
 
 # BONUS
 
-## Search Bar
+## Search Bar |
 
 **Enable search functionality for the site!!**
 
 
-## Help Bot
+## Help Bot |
 
 **Create a Help Bot for the site where you can chat live with a representative**
