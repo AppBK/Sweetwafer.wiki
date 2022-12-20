@@ -17,6 +17,14 @@
 ## User Account Page (Redacted)
 <img width="1273" alt="account_redacted" src="https://user-images.githubusercontent.com/107947798/208728475-91ca4dd7-e8c0-4621-ba9c-211ec1da784a.png">
 
+## Shopping Cart (Empty)
+<img width="1426" alt="shopping_cart_empty" src="https://user-images.githubusercontent.com/107947798/208728957-f280ff36-09cf-4bd3-bb59-19a76badfa3d.png">
+
+
+## Shopping Cart (with Item)
+<img width="1422" alt="cart_item" src="https://user-images.githubusercontent.com/107947798/208729119-8fa0df8f-9fa7-424e-af59-d0ac8ba06041.png">
+
+
 
 ## Shipping Page
 <img width="1423" alt="shipping" src="https://user-images.githubusercontent.com/107947798/208588820-3fdeffe6-cba1-4b35-90a1-b942426773ed.png">
