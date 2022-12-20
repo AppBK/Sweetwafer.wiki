@@ -24,4 +24,13 @@ Sweetwafer is an e-commerce site that is dedicated to providing musicians access
 * All visitors to a particular product page will be able to view all reviews for that item.
 * Logged in users can add, edit and delete their own reviews.
 
-## 5
+## 5. Shopping Cart
+* Logged in users should be able to add to, edit, and delete the content of their shopping carts.
+
+
+## 6. Sales
+* Logged in admins should be able to add, edit and delete the info in the sales_team table.
+
+
+## 7 Product Images
+* Logged in admins should be able to add, edit and delete images for products in the inventory.
