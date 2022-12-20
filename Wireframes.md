@@ -1,3 +1,7 @@
+## Home Page
+![sweetwater com-1653080325](https://user-images.githubusercontent.com/107947798/208589392-576e8918-3bb9-4fe7-a526-91537360af63.jpg)
+
+
 ## Sign-up Page
 <img width="1437" alt="signup_pass_vals" src="https://user-images.githubusercontent.com/107947798/208588292-76f3d3af-c06e-436d-9eef-9d05a2440802.png">
 
