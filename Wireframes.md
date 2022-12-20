@@ -1,5 +1,5 @@
 ## Home Page
-![sweetwater com-1653080325](https://user-images.githubusercontent.com/107947798/208589392-576e8918-3bb9-4fe7-a526-91537360af63.jpg)
+<img width="1270" alt="home" src="https://user-images.githubusercontent.com/107947798/208727332-fd9b3912-ea7c-4e43-8d63-13a4ca462e70.png">
 
 
 ## Sign-up Page
