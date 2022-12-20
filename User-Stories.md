@@ -35,29 +35,34 @@
 
 ### Add to Cart
 * When logged in I should be able to add items to my cart.
+* Form should inform me of bad input!
 
 ### Update Cart
 * When logged in I should be able to change the quantity of each type of item in my cart.
+* Form should inform me of bad input!
 
 ### Delete Cart Contents
 * When logged in I should be able to delete an item or the entire contents of the cart.
+* Form should inform me of bad input!
 
 
-
-## Shipping Info (Feature 1: User -> CRUD)
+## Shipping Info (Feature 2: User -> CRUD)
 
 ### Read Shipping Info
-* When on my account page, i'd like to page to display a table with my Shipping Info entries in it.
+* When on my account page, i'd like to see a table with my Shipping Info entries in it.
 
 ### Create a new entry in the Shipping Info table for yourself
 * When logged in, I would like to be able to access my account info on a page /myaccount
 * I would like a button on my account page that allows me to create new shipping info for myself.
+* Form should inform me of input errors!
 
 ### Update Shipping
 * When on my account page, I would like to see an edit button next to each entry in the Shipping Info table.
 * Upon pressing the edit button, I should be redirected to a page that is identical to the original form but has been pre-populated with the info for that entry in the table.
+* Form should inform me of input errors!
 
 ### Delete Shipping Info
 * When on my account page, I'd like a button to delete an entry that should be rendered on the edit page.
 * Shipping form should have error handling.
+* Form should inform me of input errors!
 
