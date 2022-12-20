@@ -1,5 +1,6 @@
 ## Home Page
-<img width="1270" alt="home" src="https://user-images.githubusercontent.com/107947798/208727332-fd9b3912-ea7c-4e43-8d63-13a4ca462e70.png">
+<img width="1630" alt="home_annotated" src="https://user-images.githubusercontent.com/107947798/208765630-ce09959f-4821-49b0-a7d0-ddef8308c174.png">
+
 
 
 ## Sign-up Page
