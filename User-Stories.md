@@ -46,7 +46,7 @@
 * Form should inform me of bad input!
 
 
-## Shipping Info (Feature 2: User -> CRUD)
+## Shipping Info (Feature 2: CRUD)
 
 ### Read Shipping Info
 * When on my account page, i'd like to see a table with my Shipping Info entries in it.
