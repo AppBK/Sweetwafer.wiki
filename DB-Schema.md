@@ -1,2 +1,2 @@
 
-![Sweetwafer_Schema02](https://user-images.githubusercontent.com/107947798/208584821-4b1ae5a6-c01a-48a1-b6a4-9b8f94f25689.png)
+![sweetwafer_db_mvp](https://user-images.githubusercontent.com/107947798/208731598-2a218f0b-56b7-4e0e-8c0b-92e944456ac5.png)
