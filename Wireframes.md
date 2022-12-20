@@ -7,7 +7,7 @@
 
 
 ## Login Page
-<img width="2552" alt="login" src="https://user-images.githubusercontent.com/107947798/208588468-4c25f256-1980-4e57-b85f-63520991851d.png">
+<img width="1735" alt="new_login" src="https://user-images.githubusercontent.com/107947798/208727612-437dcd05-12a0-4a4c-9ca8-b44282724495.png">
 
 
 ## User Account Page
