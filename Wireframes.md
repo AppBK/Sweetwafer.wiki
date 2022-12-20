@@ -3,7 +3,11 @@
 
 
 ## Login Page
-<img width="2560" alt="login" src="https://user-images.githubusercontent.com/107947798/208588345-347c9f98-e045-442b-ac86-c6f863983612.png">
+<img width="2552" alt="login" src="https://user-images.githubusercontent.com/107947798/208588468-4c25f256-1980-4e57-b85f-63520991851d.png">
+
+
+## User Account Page
+<img width="1427" alt="account_new" src="https://user-images.githubusercontent.com/107947798/208588578-7412e4ca-5cee-4259-a10b-f0c2a1bfe928.png">
 
 
 ## Shipping Page
