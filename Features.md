@@ -1,4 +1,23 @@
 # Sweetwafer Feature List
 Sweetwafer is an e-commerce site that is dedicated to providing musicians access to the largest inventory of musical instruments, equipment, and software at the greatest prices available!
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 0. New account creation, log in, log out, and guest/demo login
+* Users can sign up, log in and log out.
+* Users can use a demo login to try the site with full privilege.
+* User's need to be logged in to leave reviews and edit account data.
+* Logged in users have access to options in the Account drop down menu in the navbar. (Account Info with edits, etc.)
+* When a user logs out they are redirected to the home page.
+
+## 1. Shipping Info
+* Logged in users can add addresses to their info to have products shipped to different locations.
+* Logged in users can edit and delete these shipping addresses
+
+## 2. Billing Info
+* Logged in users can add billing info entries to use with different orders.
+* Logged in users can edit and delete this billing info.
+
+## 3. Inventory
+* All visitors to the site can navigate around to view the available inventory.
+* Logged in admins can add, edit, and remove items from the inventory.
+
+## 4.
