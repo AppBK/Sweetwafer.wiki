@@ -3,7 +3,7 @@ Sweetwafer is an e-commerce site that is dedicated to providing musicians access
 
 ## 1. Shopping Cart
 * Logged in users should be able to add products to their shopping cart.
-# Logged in users should be able to view the products in their shopping cart.
+* Logged in users should be able to view the products in their shopping cart.
 * Logged in users should be able to edit the quantity of an item in their shopping cart.
 * Logged in users should be able to delete products from their shopping cart.
 * Logged in users should be able to place an order for the items in their shopping cart.
