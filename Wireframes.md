@@ -1,5 +1,6 @@
 ## Home Page
-<img width="1630" alt="home_annotated" src="https://user-images.githubusercontent.com/107947798/208765630-ce09959f-4821-49b0-a7d0-ddef8308c174.png">
+
+<img width="2256" alt="landingPage" src="https://github.com/AppBK/Sweetwafer/assets/107947798/006f6bd8-443b-45f9-a423-23839b973488">
 
 
 
