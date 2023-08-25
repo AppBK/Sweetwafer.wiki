@@ -26,7 +26,7 @@
 * The demo user should possess all privileges necessary to test all features of the site.
 
 
-## Shopping Cart (Feature 1: CRUD)
+# Shopping Cart (Feature 1: CRUD)
 ***All new users will have a unique cart with id generated for them upon account signup***
 
 ### When on the /cart page:
@@ -46,7 +46,7 @@
 ### Place an Order
 * As a logged in user I would like to ultimately place an order for the items in my shopping cart.
 
-## Shipping Info (Feature 2: CRUD)
+# Shipping Info (Feature 2: CRUD)
 
 ### Read Shipping Info
 * When on my account page, I'd like to see a table with my Shipping Info entries in it.
