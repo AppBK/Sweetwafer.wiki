@@ -17,7 +17,7 @@ Sweetwafer is an e-commerce site that is dedicated to providing musicians access
 * Logged in users can add, edit and delete their own reviews.
 
 
-# BONUS
+# Bonus Features
 
 * AWS
 * Search Bar
