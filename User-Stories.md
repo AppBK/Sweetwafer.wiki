@@ -43,6 +43,8 @@
 ### Delete Cart Contents
 * As a logged in user I should be able to delete an item or the entire contents of the cart.
 
+### Place an Order
+* As a logged in user I would like to ultimately place an order for the items in my shopping cart.
 
 ## Shipping Info (Feature 2: CRUD)
 
