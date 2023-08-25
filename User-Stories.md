@@ -3,7 +3,7 @@
 ### Sign Up
 * I want to be able to create a new account for the site as an un-registered user.
 * When I am on the /signup page:
-  * I can enter my email address and password to create an account
+* I can enter my email address and password to create an account
   * After the above, I will be given another form in which to enter my name
   * Website should log me in upon new account creation.
 * When I enter invalid data into the sign-up form:
