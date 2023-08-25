@@ -29,7 +29,7 @@
 ## Shopping Cart (Feature 1: CRUD)
 ***All new users will have a unique cart with id generated for them upon account signup***
 
-# When on the /cart page:
+### When on the /cart page:
 ### View Cart
 * When logged in I should be able to click on my cart to review it's contents.
 
