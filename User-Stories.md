@@ -48,6 +48,8 @@
 
 # Shipping Info (Feature 2: CRUD)
 
+# When on the /account page:
+
 ### Read Shipping Info
 * When on my account page, I'd like to see a table with my Shipping Info entries in it.
 
