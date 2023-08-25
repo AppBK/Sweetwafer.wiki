@@ -12,12 +12,9 @@
 <img width="1735" alt="new_login" src="https://user-images.githubusercontent.com/107947798/208727612-437dcd05-12a0-4a4c-9ca8-b44282724495.png">
 
 
-## User Account Page (New User)
-<img width="1848" alt="account_new_annotated" src="https://user-images.githubusercontent.com/107947798/208759208-2d4d7a16-ce97-4b89-af8a-2e49937c70d5.png">
-
-
 ## User Account Page (Redacted)
-<img width="1836" alt="account_filled_annotated" src="https://user-images.githubusercontent.com/107947798/208759194-969eb8b6-cf0b-4fa6-aba6-42e303875a5c.png">
+<img width="2288" alt="accountPage" src="https://github.com/AppBK/Sweetwafer/assets/107947798/c06259ca-b6da-4c9e-88a6-1a08d8fd2dfc">
+
 
 
 ## Shopping Cart (Empty)
