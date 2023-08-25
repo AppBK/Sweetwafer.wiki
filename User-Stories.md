@@ -1,7 +1,5 @@
 # Users
 
-## Auth (Feature 0)
-
 ### Sign Up
 * I want to be able to create a new account for the site as an un-registered user.
  * When I am on the /signup page:
