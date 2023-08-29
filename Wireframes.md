@@ -30,7 +30,8 @@
 
 
 ## Shipping Form
-<img width="1690" alt="shipping_annotated" src="https://user-images.githubusercontent.com/107947798/208759124-a0d3aca6-b9f0-447c-b324-421dc1d0052a.png">
+<img width="2280" alt="shipping_form" src="https://github.com/AppBK/Sweetwafer/assets/107947798/568747df-7096-42ee-86f5-3483c3f84d34">
+
 
 
 
