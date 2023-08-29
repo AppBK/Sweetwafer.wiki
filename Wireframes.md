@@ -22,7 +22,8 @@
 
 
 ## Shopping Cart (with Item)
-<img width="2560" alt="shopping_cart" src="https://github.com/AppBK/Sweetwafer/assets/107947798/3c5052ac-2281-402c-9586-a60922a886b2">
+<img width="2285" alt="shopping_cart" src="https://github.com/AppBK/Sweetwafer/assets/107947798/79f9f520-5653-4083-b37e-408fe5318f69">
+
 
 
 
