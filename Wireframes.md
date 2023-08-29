@@ -15,6 +15,8 @@
 ## User Account Page (Redacted)
 <img width="2288" alt="accountPage" src="https://github.com/AppBK/Sweetwafer/assets/107947798/c06259ca-b6da-4c9e-88a6-1a08d8fd2dfc">
 
+## Product page
+<img width="2254" alt="product_page" src="https://github.com/AppBK/Sweetwafer/assets/107947798/b9add67b-b797-4e77-a92f-ac067d97fce2">
 
 
 ## Shopping Cart (Empty)
@@ -36,7 +38,8 @@
 
 
 ## Billing Form
-<img width="1556" alt="billing_annotated" src="https://user-images.githubusercontent.com/107947798/208759145-645b220b-1f5e-4d27-bafa-65d990ecea74.png">
+<img width="2560" alt="billing _form" src="https://github.com/AppBK/Sweetwafer/assets/107947798/9013e17f-aea5-42b1-9f28-8c7fdc79f744">
+
 
 
 
