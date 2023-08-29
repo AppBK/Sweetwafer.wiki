@@ -38,8 +38,7 @@
 
 
 ## Billing Form
-<img width="2560" alt="billing _form" src="https://github.com/AppBK/Sweetwafer/assets/107947798/9013e17f-aea5-42b1-9f28-8c7fdc79f744">
-
+<img width="2275" alt="billing_form" src="https://github.com/AppBK/Sweetwafer/assets/107947798/25d7e356-a2e5-4715-944b-4ed07a575f08">
 
 
 
