@@ -1,6 +1,7 @@
 ## Home Page
+![Sweetwafer_LandingPage_Wireframe drawio](https://github.com/AppBK/Sweetwafer/assets/107947798/76139b14-b9bd-4132-ac7d-d4cf444ce2cb)
 
-![Sweetwafer_LandingPage_Wireframe drawio](https://github.com/AppBK/Sweetwafer/assets/107947798/7354763a-ba24-4a9a-8556-2e814f214ff9)
+
 
 
 
