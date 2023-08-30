@@ -23,8 +23,9 @@
 <img width="1426" alt="shopping_cart_empty" src="https://user-images.githubusercontent.com/107947798/208728957-f280ff36-09cf-4bd3-bb59-19a76badfa3d.png">
 
 
-## Shopping Cart (with Item)
-<img width="2285" alt="shopping_cart" src="https://github.com/AppBK/Sweetwafer/assets/107947798/79f9f520-5653-4083-b37e-408fe5318f69">
+## Shopping Cart (with Item(s))
+![Sweetwafer_Cart_Wireframe drawio](https://github.com/AppBK/Sweetwafer/assets/107947798/32f614b1-c208-455a-a319-e32e6e3ecf08)
+
 
 
 
