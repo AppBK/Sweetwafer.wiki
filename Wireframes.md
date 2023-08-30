@@ -1,6 +1,6 @@
 ## Home Page
 
-<img width="2256" alt="landingPage" src="https://github.com/AppBK/Sweetwafer/assets/107947798/006f6bd8-443b-45f9-a423-23839b973488">
+![Sweetwafer_LandingPage_Wireframe drawio](https://github.com/AppBK/Sweetwafer/assets/107947798/7354763a-ba24-4a9a-8556-2e814f214ff9)
 
 
 
