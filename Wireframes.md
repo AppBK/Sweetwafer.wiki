@@ -33,7 +33,8 @@
 
 
 ## Shipping Form
-<img width="2280" alt="shipping_form" src="https://github.com/AppBK/Sweetwafer/assets/107947798/568747df-7096-42ee-86f5-3483c3f84d34">
+![ShippingForm drawio](https://github.com/AppBK/Sweetwafer/assets/107947798/88dc89bf-92be-4e57-860b-f570dda40fc9)
+
 
 
 
