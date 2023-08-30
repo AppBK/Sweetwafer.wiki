@@ -3,7 +3,8 @@
 
 
 ## Shopping Cart (with Item(s)) Feature 1
-![Sweetwafer_Cart_Wireframe drawio](https://github.com/AppBK/Sweetwafer/assets/107947798/32f614b1-c208-455a-a319-e32e6e3ecf08)
+![Sweetwafer_Cart_Wireframe drawio](https://github.com/AppBK/Sweetwafer/assets/107947798/d01d1058-c10b-41bf-9ff7-881dc0e88c7d)
+
 
 
 ## Shipping Form Feature 2
